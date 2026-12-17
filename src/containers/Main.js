@@ -1,10 +1,10 @@
-import React, {useState, useEffect, useRef} from "react";
+import React, { useState, useEffect, useRef } from "react";
 import "./Main.scss";
-import {greeting, socialMediaLinks, contactInfo} from "../portfolio";
+import { greeting, socialMediaLinks, contactInfo } from "../portfolio";
 import mayankProfileImg from "../assets/images/mayank_profile.png";
 
 // Lightweight Scroll-Reveal component using native IntersectionObserver
-const Reveal = ({children, className = "", delay = 0}) => {
+const Reveal = ({ children, className = "", delay = 0 }) => {
   const [isVisible, setIsVisible] = useState(false);
   const domRef = useRef(null);
 
@@ -605,9 +605,6 @@ const Main = () => {
             </div>
           </Reveal>
         </main>
-        <p style={{textAlign: "center", marginTop: "1rem", color: "red"}}>
-          Test Git
-        </p>
       </div>
     </div>
   );
