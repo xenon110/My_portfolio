@@ -605,6 +605,9 @@ const Main = () => {
             </div>
           </Reveal>
         </main>
+        <p style={{textAlign: "center", marginTop: "1rem", color: "red"}}>
+          Test Git
+        </p>
       </div>
     </div>
   );
